@@ -2,9 +2,9 @@
 
 An end-to-end Python pipeline that annotates human mitochondrial genome from genome architecture to disease mapping. 
 
-> **Approach:** All outputs in this pipeline were validated against the NCBI reference sequence (NC_012920.1) prior to reporting. No result was accepted without concordance on length, gene count, coding density, and origin positions.
->
-> If it didn't match, it didn't ship.
+**Approach:** All outputs in this pipeline were validated against the NCBI reference sequence (NC_012920.1) prior to reporting. No result was accepted without concordance on length, gene count, coding density, and origin positions.
+
+If it didn't match, it didn't ship.
 
 
 ## 👤 Author
@@ -104,4 +104,4 @@ workflow/module_01 to 05 - Detailed modules
 - [ ] Add more disease variants (LHON, MERRF)
 - [ ] Add AT-skew analysis
 - [ ] Export GenBank format
-
+- [ ] Extend verification approach to pathogen genomes / screening checks
