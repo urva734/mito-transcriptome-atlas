@@ -2,6 +2,11 @@
 
 An end-to-end Python pipeline that annotates human mitochondrial genome from genome architecture to disease mapping. 
 
+> **Approach:** All outputs in this pipeline were validated against the NCBI reference sequence (NC_012920.1) prior to reporting. No result was accepted without concordance on length, gene count, coding density, and origin positions.
+>
+> If it didn't match, it didn't ship.
+
+
 ## 👤 Author
 **Urva Sohail**
 
