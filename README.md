@@ -3,9 +3,9 @@
 An end-to-end Python pipeline that annotates human mitochondrial genome from genome architecture to disease mapping. 
 
 **Approach:** All outputs in this pipeline were validated against the NCBI reference sequence (NC_012920.1) prior to reporting. No result was accepted without concordance on length, gene count, coding density, and origin positions.
-
 If it didn't match, it didn't ship.
-
+## ✅ Verified Against
+**NCBI Reference: NC_012920.1** — Length 16,569 bp | 37 genes | 92.7% coding
 
 ## 👤 Author
 **Urva Sohail**
