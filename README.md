@@ -104,4 +104,4 @@ workflow/module_01 to 05 - Detailed modules
 - [ ] Add more disease variants (LHON, MERRF)
 - [ ] Add AT-skew analysis
 - [ ] Export GenBank format
-- [ ] Extend verification approach to pathogen genomes / screening checks
+- [ ] Extend validation framework to other reference genomes
