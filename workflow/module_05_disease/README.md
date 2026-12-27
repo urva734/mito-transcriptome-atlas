@@ -1,18 +1,20 @@
 # Module 05: Disease Association - MELAS
 
-**Variant:** m.3243A>G in MT-TL1 (tRNA-Leu UUR)
-**File:** ../results/melas_mutation.txt
+**Variant:** m.3243A>G in MT-TL1 (TRNL1 in the GenBank record), tRNA-Leu(UUR)
+**Output:** results/melas_mutation.txt
 
-**Mechanism:**
-- WT: A-U pair in D-loop, stable cloverleaf
-- Mutant: G-U wobble, destabilized
-- Loss of taurine modification at U34
-- Impaired aminoacylation -> stalled translation
+**What this pipeline measured:**
+- TRNL1 position: 3230-3304, length 75 nt
+- Genome position 3243 base confirmed as A in the reference, changed to G
+- Position 14 within the tRNA, in the D-loop region
+- GC content: 38.7% in wild type, 40.0% in mutant
 
-**Impact:** ND6/COX deficiency, Complex I/IV defect, lactic acidosis. Severity >60% heteroplasmy.
+**Interpretation:**
+- GC content alone does not prove destabilization, and it rises rather than falls in the mutant
+- Published work links m.3243A>G to altered tRNA structure and processing, and to loss of the taurine modification at the wobble position, which impairs decoding of UUG codons
+- Reduced mitochondrial translation affects OXPHOS complexes that contain mtDNA-encoded subunits
 
-**Phenotype:** MELAS - stroke-like episodes, myopathy, encephalopathy.
+**Phenotype:** MELAS, mitochondrial encephalomyopathy, lactic acidosis, and stroke-like episodes. Severity varies with heteroplasmy level and tissue distribution.
 
-**Conclusion:** Single base change disrupts RNA structure -> OXPHOS failure.
+**Conclusion:** A single base change in a mitochondrial tRNA can impair mitochondrial protein synthesis and energy production.
 
-Ref: Goto et al. Nature 1990.
