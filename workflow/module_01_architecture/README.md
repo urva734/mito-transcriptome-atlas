@@ -1,11 +1,14 @@
 # Module 01: Genome Architecture
 
-**Input:** data/mito.fasta
-**Output:** results/gene_table.csv, figures/circular_map.png
+Input: data/mito.fasta (NC_012920.1)
+Output: results/gene_table.csv, figures/circular_map.png
 
-- Length: 16569 bp
-- Genes: 37 (13 CDS, 22 tRNA, 2 rRNA)
-- Coding: 92.7%
-- N at 3107: reference ambiguity
+Architecture:
+- Length: 16,569 bp circular, no introns
+- 37 genes (13 CDS, 22 tRNA, 2 rRNA)
+- Coding density: 92.7%, overlapping reading frames
+- N at 3107: rCRS reference ambiguity (historical artifact)
 
-**Conclusion:** Highly compact genome, no introns.
+Method: Custom GenBank parser in pure Python. Extracted locus coordinates, strand orientation, biotype classification. Generated circular map via polar coordinate transformation.
+
+Conclusion: Highly compact genome demonstrating evolutionary pressure to minimize size, polycistronic organization.

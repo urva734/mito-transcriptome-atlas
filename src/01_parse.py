@@ -13,7 +13,7 @@ print(f"N at 3107: {seq[3106]} (validation)")
 genes = []
 covered = set()
 for feat in record.features:
-    if feat.type in ["gene", "rRNA", "tRNA", "CDS"]:
+    if feat.type in ["rRNA", "tRNA", "CDS"]:
         start = int(feat.location.start)
         end = int(feat.location.end)
         strand = feat.location.strand
@@ -23,6 +23,7 @@ for feat in record.features:
             covered.add(i)
 
 df = pd.DataFrame(genes, columns=["type","name","start","end","strand","length"])
+Path("results").mkdir(exist_ok=True)
 df.to_csv("results/gene_table.csv", index=False)
 
 coding_pct = len(covered)/len(seq)*100
